@@ -1,9 +1,9 @@
 # LinkedIn Post 05: Build in Public Engineering Story
 
-**File:** `marketing/linkedin-posts/05-build-in-public.md`  
+**File:** `marketing/linkedin-posts/05-build-in-public/post.md`  
 **Target Audience:** Software engineers, indie hackers, product builders, and tech enthusiasts.  
 **Strategic Framework:** Behind-the-Scenes Build-in-Public Recap (Authority & Craftsmanship).  
-**Visual Asset:** Code snippet or terminal screenshot, paired with `design/social-banners/linkedin-post-graphic.png`.  
+**Visual Asset:** Code snippet or terminal screenshot, paired with `marketing/linkedin-posts/01-founder-launch-story/creative-1200x627.png`.  
 **Posting Time:** Friday, 9:30 AM ET.  
 
 ---

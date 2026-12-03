@@ -3,7 +3,7 @@
 **File:** `marketing/twitter-posts/launch-thread.md`  
 **Target Platform:** Twitter / X  
 **Post Format:** 7-Tweet Viral Thread  
-**Primary Visual Asset:** `design/social-banners/twitter-card.png`  
+**Primary Visual Asset:** `marketing/twitter-posts/twitter-card.png`  
 **Posting Time:** Tuesday or Wednesday, 9:00 AM ET  
 
 ---
@@ -21,7 +21,7 @@ Why did LinkedIn forget?
 
 Here is how we fixed it with a 1-keystroke native Chrome extension: 🧵👇
 
-*Visual attachment cue: Attach `design/social-banners/twitter-card.png`*
+*Visual attachment cue: Attach `marketing/twitter-posts/twitter-card.png`*
 
 ---
 

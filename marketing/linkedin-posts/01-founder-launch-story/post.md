@@ -1,9 +1,9 @@
 # LinkedIn Post 01: The Founder Launch Story
 
-**File:** `marketing/linkedin-posts/01-founder-launch-story.md`  
+**File:** `marketing/linkedin-posts/01-founder-launch-story/post.md`  
 **Target Audience:** Creators, founders, marketers, and professionals who write on LinkedIn.  
 **Strategic Framework:** Problem -> Agitate -> Solution (Justin Welsh style founder narrative).  
-**Visual Asset:** `design/social-banners/linkedin-post-graphic.png`  
+**Visual Asset:** `marketing/linkedin-posts/01-founder-launch-story/creative-1200x627.png`  
 **Posting Time:** Tuesday or Wednesday, 8:15 AM ET.  
 
 ---
@@ -72,7 +72,7 @@ Let me know what you think once you try your first Ctrl+B / Cmd+B!
 ---
 
 ## Publishing Checklist
-- [ ] Image attached: `design/social-banners/linkedin-post-graphic.png`
+- [ ] Image attached: `marketing/linkedin-posts/01-founder-launch-story/creative-1200x627.png`
 - [ ] Link placed exclusively in first comment (never in post body)
 - [ ] Reply to every comment within the first 60 minutes
 - [ ] Tag relevant collaborators or beta testers in comments

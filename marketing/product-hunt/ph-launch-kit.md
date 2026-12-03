@@ -64,20 +64,20 @@ I would love to hear your feedback. What editor shortcut do you wish other web a
 Product Hunt allows up to 5-8 gallery assets. Use this exact sequence:
 
 1. **Hero Asset (Primary Showcase):**  
-   - File: `design/social-banners/product-hunt-hero.png` (1270 x 760 px)  
+   - File: `marketing/product-hunt/product-hunt-hero.png` (1270 x 760 px)  
    - Shows: High-contrast 3D keycap icon, hero headline, and before-and-after text contrast.
 
-2. **Screenshot 1: The Editor in Action:**  
+2. **Screenshot 1: Native Bold Value Prop:**  
    - File: `design/store-screenshots/screenshot-1-hero-shortcut.png` (1280 x 800 px)  
-   - Shows: The LinkedIn post composer with clean bold text applied natively.
+   - Shows: Before vs After LinkedIn post cards with Ctrl+B and Cmd+B keycaps.
 
-3. **Screenshot 2: Before and After Comparison:**  
-   - File: `design/store-screenshots/screenshot-2-before-after.png` (1280 x 800 px)  
-   - Shows: Side-by-side contrast between unformatted and bold formatted LinkedIn post drafts.
+3. **Screenshot 2: Zero-Toolbar Workflow:**  
+   - File: `design/store-screenshots/screenshot-2-workflow-speed.png` (1280 x 800 px)  
+   - Shows: Live LinkedIn composer 3-step shortcut workflow.
 
-4. **Screenshot 3: In-Situ Live LinkedIn Interface:**  
-   - File: `design/store-screenshots/screenshot-3-in-situ-editor.png` (1280 x 800 px)  
-   - Shows: Real LinkedIn editor composer with shortcut trigger in production environment.
+4. **Screenshot 3: Real Bold vs Fake Unicode:**  
+   - File: `design/store-screenshots/screenshot-3-real-vs-unicode.png` (1280 x 800 px)  
+   - Shows: Side-by-side comparison proving native bold stays searchable and accessible.
 5. **Store Promo Asset: 3D Keycap Marquee Banner:**  
    - File: `design/promo-tiles/marquee-banner-1400x560.png` (1400 x 560 px)  
    - Shows: High-resolution brand showcase featuring 3D keycaps and native LinkedIn post.
@@ -125,7 +125,7 @@ Product Hunt allows up to 5-8 gallery assets. Use this exact sequence:
 - **12:01 AM PT:** Submit Product Hunt listing and verify hero banner rendering.
 - **12:05 AM PT:** Post Maker's First Comment immediately.
 - **12:15 AM PT:** Send WhatsApp and DM notifications to Tier 1 early supporters.
-- **7:00 AM PT:** Publish LinkedIn Founder Launch Post (`01-founder-launch-story.md`).
+- **7:00 AM PT:** Publish LinkedIn Founder Launch Post (`01-founder-launch-story/post.md`).
 - **7:30 AM PT:** Publish Twitter/X Launch Thread (`launch-thread.md`).
 - **8:00 AM to 8:00 PM PT:** Monitor Product Hunt dashboard. Respond to every user comment within 20 minutes.
 - **1:00 PM PT (T+13h):** Post mid-day milestone update on social channels.

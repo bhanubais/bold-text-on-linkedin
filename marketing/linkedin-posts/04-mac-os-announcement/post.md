@@ -1,9 +1,9 @@
 # LinkedIn Post 04: macOS Announcement (Cmd+B Parity)
 
-**File:** `marketing/linkedin-posts/04-mac-os-announcement.md`  
+**File:** `marketing/linkedin-posts/04-mac-os-announcement/post.md`  
 **Target Audience:** Mac users, Apple ecosystem creators, tech founders, and designers.  
 **Strategic Framework:** Targeted Community Feature Callout (High Relevancy).  
-**Visual Asset:** `design/social-banners/linkedin-post-graphic.png` or `design/store-screenshots/screenshot-4-universal-support.png`.  
+**Visual Asset:** `design/store-screenshots/screenshot-4-works-everywhere.png` or `marketing/linkedin-posts/01-founder-launch-story/creative-1200x627.png`.  
 **Posting Time:** Monday or Wednesday, 10:00 AM ET.  
 
 ---

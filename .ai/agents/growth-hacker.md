@@ -32,20 +32,20 @@
 ## Active Task Queue
 
 - [x] **Task 1: High-Converting LinkedIn Posts (`/marketing/linkedin-posts/`)**
-  - `01-founder-launch-story.md`: The personal story behind building the extension, the frustration with LinkedIn's editor, and the 1-keystroke fix.
-  - `02-carousel-copy.md`: Slide-by-slide copy paired with the 5 visual carousel slides in `/design/social-banners/carousel/`.
-  - `03-the-unicode-trap.md`: Contrasting fake font generator symbols against true native rich text.
-  - `04-mac-os-announcement.md`: Dedicated post highlighting `Cmd+B` support for Apple users.
-  - `05-build-in-public.md`: Milestone update sharing technical learnings, open source repo, and Manifest V3 rebuild.
+  - `01-founder-launch-story/post.md`: The personal story behind building the extension, paired with co-located `creative-1200x627.png`.
+  - `02-carousel-unicode-truth/post.md`: Slide-by-slide copy paired with co-located `carousel-slide-1.png` to `5.png`.
+  - `03-the-unicode-trap/post.md`: Contrasting fake font generator symbols against true native rich text.
+  - `04-mac-os-announcement/post.md`: Dedicated post highlighting `Cmd+B` support for Apple users.
+  - `05-build-in-public/post.md`: Milestone update sharing technical learnings, open source repo, and Manifest V3 rebuild.
 
 - [x] **Task 2: Twitter/X Launch Thread (`/marketing/twitter-posts/launch-thread.md`)**
   - A punchy 7-tweet thread breaking down the problem, the solution, the architecture (clean JS, Bun tests), and a direct link to the Chrome Web Store.
-  - Reference visual assets from `/design/social-banners/twitter-card.png`.
+  - Paired with co-located `/marketing/twitter-posts/twitter-card.png`.
 
 - [x] **Task 3: Product Hunt Complete Launch Kit (`/marketing/product-hunt/ph-launch-kit.md`)**
   - Product Name & Tagline (strictly <= 60 characters: 52 chars).
   - Maker's First Comment (authentic, concise, explains why built, invites feedback: 280 words).
-  - Gallery media asset roadmap referencing `/design/social-banners/product-hunt-hero.png` and store screenshots.
+  - Gallery media asset roadmap referencing co-located `/marketing/product-hunt/product-hunt-hero.png` and `/design/store-screenshots/`.
   - Upvote & outreach templates for personal networks.
 
 - [x] **Task 4: Master Marketing Playbook (`/marketing/README.md`)**

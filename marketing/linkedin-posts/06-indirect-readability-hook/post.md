@@ -1,10 +1,10 @@
 # LinkedIn Post 06: Indirect Readability & Visual Anchor Post
 
-**File:** `marketing/linkedin-posts/06-indirect-readability-post.md`  
+**File:** `marketing/linkedin-posts/06-indirect-readability-hook/post.md`  
 **Campaign Track:** Track 10 (Indirect Value-First LinkedIn Campaign)  
 **Target Audience:** LinkedIn creators, founders, marketers, and B2B writers who want higher post readability and dwell time.  
 **Strategic Framework:** Value-First Readability Insight -> Native Fix Reveal -> First-Comment Soft CTA.  
-**Visual Asset:** `design/social-banners/linkedin-indirect-hook-1350x1500.png` (`1350 x 1500 px`, Title + Picture fishing hook)  
+**Visual Asset:** `marketing/linkedin-posts/06-indirect-readability-hook/creative-1350x1500.png` (`1350 x 1500 px`, Title + Picture fishing hook)  
 **Recommended Posting Time:** Tuesday or Wednesday, 8:30 AM local audience time.
 
 ---
@@ -60,7 +60,7 @@ It uses LinkedIn's built-in bold formatting (no fake Unicode characters), runs l
 ---
 
 ## Publishing Checklist
-- [ ] Attach `design/social-banners/linkedin-indirect-hook-1350x1500.png` (`1350 x 1500 px`)
+- [ ] Attach `marketing/linkedin-posts/06-indirect-readability-hook/creative-1350x1500.png` (`1350 x 1500 px`)
 - [ ] Paste the post body + 5 hashtags (do NOT put the Chrome Web Store URL in the post body)
 - [ ] Immediately post the First Comment with the Chrome Web Store URL after publishing
 - [ ] Reply to early comments in the first 60 minutes to build momentum
