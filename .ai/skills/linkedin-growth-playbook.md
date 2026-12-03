@@ -36,3 +36,9 @@ Create high-engagement LinkedIn content to promote the extension organically.
 ## Hashtag Strategy
 - Max 3-5 per post.
 - Mix: #LinkedIn + #ProductivityTips + #ChromeExtension + #BuildInPublic + niche tag.
+
+## Co-Located Campaign Bundle Convention (Mandatory)
+- Store every social campaign in its own folder inside `/marketing/<channel>/<campaign-slug>/` (for example, `marketing/linkedin-posts/06-indirect-readability-hook/`).
+- Keep the post copy (`post.md`) and its campaign-specific artwork (`creative-<WxH>.png` or `carousel-slide-*.png`) together inside that same folder.
+- Never place campaign-specific social images inside `/design/`. `/design/` is reserved exclusively for Chrome Web Store screenshots, promo tiles, and master brand assets.
+

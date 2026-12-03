@@ -1,9 +1,9 @@
 # LinkedIn Post 02: Educational Document Carousel Copy
 
-**File:** `marketing/linkedin-posts/02-carousel-copy.md`  
+**File:** `marketing/linkedin-posts/02-carousel-unicode-truth/post.md`  
 **Target Audience:** Solopreneurs, copywriters, B2B creators, and LinkedIn power users.  
 **Strategic Framework:** Educational Breakdown & Mental Model (Sahil Bloom style).  
-**Visual Asset:** 5-Slide PDF Document Carousel exported from `design/social-banners/carousel/` (`carousel-slide-1.png` to `carousel-slide-5.png`).  
+**Visual Asset:** 5-Slide PDF Document Carousel co-located in `marketing/linkedin-posts/02-carousel-unicode-truth/` (`carousel-slide-1.png` to `carousel-slide-5.png`).  
 **Posting Time:** Thursday, 9:00 AM ET.  
 
 ---
@@ -34,14 +34,14 @@ Which slide surprised you the most?
 ## Slide-by-Slide Content & Design Alignment
 
 ### Slide 1: The Hook (Cover Slide)
-- **Asset File:** `design/social-banners/carousel/carousel-slide-1.png`
+- **Asset File:** `marketing/linkedin-posts/02-carousel-unicode-truth/carousel-slide-1.png`
 - **Headline:** Why 90% of Creators Format Bold Text Wrong on LinkedIn
 - **Sub-headline:** (And how it quietly ruins your reach)
 - **Key Visual:** Split comparison showing a broken Unicode generator block versus a clean native bold sentence.
 - **Swipe Cue:** "Swipe to see the hidden flaw ->"
 
 ### Slide 2: The Hidden Flaw (The Unicode Trap)
-- **Asset File:** `design/social-banners/carousel/carousel-slide-2.png`
+- **Asset File:** `marketing/linkedin-posts/02-carousel-unicode-truth/carousel-slide-2.png`
 - **Headline:** External Font Generators Don't Make Real Letters
 - **Core Explanation:**
   - When you copy bold text from a random font website, you aren't copying formatted text.
@@ -52,7 +52,7 @@ Which slide surprised you the most?
   3. **Visual Glitches:** Devices missing those glyph fonts display empty rectangular boxes (tofu symbols).
 
 ### Slide 3: The Secret (The Hidden Native Engine)
-- **Asset File:** `design/social-banners/carousel/carousel-slide-3.png`
+- **Asset File:** `marketing/linkedin-posts/02-carousel-unicode-truth/carousel-slide-3.png`
 - **Headline:** LinkedIn Already Supports Real Bold
 - **Core Explanation:**
   - LinkedIn's web editor uses HTML contenteditable under the hood.
@@ -62,7 +62,7 @@ Which slide surprised you the most?
   - So millions of creators thought third-party generator websites were their only option.
 
 ### Slide 4: The Solution (1 Keystroke Fix)
-- **Asset File:** `design/social-banners/carousel/carousel-slide-4.png`
+- **Asset File:** `marketing/linkedin-posts/02-carousel-unicode-truth/carousel-slide-4.png`
 - **Headline:** Meet LinkedIn Rich Text Shortcuts
 - **How It Works:**
   - Step 1: Highlight any text in your post or comment draft.
@@ -74,7 +74,7 @@ Which slide surprised you the most?
   - Retains 100% accessibility compliance.
 
 ### Slide 5: The Action (Install & Share)
-- **Asset File:** `design/social-banners/carousel/carousel-slide-5.png`
+- **Asset File:** `marketing/linkedin-posts/02-carousel-unicode-truth/carousel-slide-5.png`
 - **Headline:** Write Cleaner Posts in Half the Time
 - **Key Takeaways:**
   - Free & Open Source on the Chrome Web Store.

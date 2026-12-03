@@ -19,34 +19,28 @@ This master playbook defines the complete go-to-market plan, multi-channel launc
 
 ---
 
-## 2. Content & Asset Inventory
+## 2. Content & Asset Inventory (Co-Located Campaign Bundles)
 
-All marketing copy and visual creatives are organized systematically:
+All campaigns pair copy and channel-specific artwork together inside self-contained folders under `/marketing/` (while store listings and core brand masters remain in `/design/`):
 
-```
+```text
 /marketing/
-├── README.md                              # This master playbook
-├── linkedin-posts/                        # High-converting LinkedIn organic posts
-│   ├── 01-founder-launch-story.md         # Day 1: Founder launch story & problem hook
-│   ├── 02-carousel-copy.md                # Day 3: 5-slide educational document carousel
-│   ├── 03-the-unicode-trap.md             # Day 5: Contrasting fake fonts vs native rich text
-│   ├── 04-mac-os-announcement.md          # Day 8: Dedicated Mac creator callout (Cmd+B)
-│   └── 05-build-in-public.md              # Day 11: Tech breakdown (clean JS, Manifest V3, Bun)
-├── twitter-posts/                         # Twitter / X viral threads
-│   └── launch-thread.md                   # 7-tweet launch thread with visual cues
-└── product-hunt/                          # Product Hunt launch engine
-    └── ph-launch-kit.md                   # Tagline, maker comment, media sequence, outreach
-
-/design/social-banners/                    # Generated visual creatives
-├── linkedin-post-graphic.png              # Landscape announcement graphic (1200x627)
-├── twitter-card.png                       # High-contrast X summary card (1200x675)
-├── product-hunt-hero.png                  # Product Hunt hero presentation card (1270x760)
-└── carousel/                              # 5-Slide 4:5 document carousel (1080x1350)
-    ├── carousel-slide-1.png               # Slide 1: Hook (Why 90% format bold wrong)
-    ├── carousel-slide-2.png               # Slide 2: The Hidden Flaw (Unicode math symbols)
-    ├── carousel-slide-3.png               # Slide 3: The Secret (Native contenteditable engine)
-    ├── carousel-slide-4.png               # Slide 4: The Solution (Ctrl+B / Cmd+B shortcut)
-    └── carousel-slide-5.png               # Slide 5: The Action (Install free on Chrome Web Store)
+├── README.md                                  # This master playbook
+├── linkedin-posts/                            # Self-contained LinkedIn campaign bundles
+│   ├── 01-founder-launch-story/               # Day 1: post.md + creative-1200x627.png
+│   ├── 02-carousel-unicode-truth/             # Day 3: post.md + carousel-slide-1..5.png
+│   ├── 03-the-unicode-trap/                   # Day 5: post.md (pairs with CWS screenshot 3)
+│   ├── 04-mac-os-announcement/                # Day 8: post.md (pairs with CWS screenshot 4)
+│   ├── 05-build-in-public/                    # Day 11: post.md
+│   ├── 06-indirect-readability-hook/          # Indirect Hook: post.md + creative-1350x1500.png
+│   └── archive-v1-portrait/                   # Legacy creative-1167x1347.png
+├── twitter-posts/                             # Twitter / X thread + paired card
+│   ├── launch-thread.md
+│   └── twitter-card.png
+├── product-hunt/                              # Product Hunt kit + hero graphic
+│   ├── ph-launch-kit.md
+│   └── product-hunt-hero.png
+└── blog/                                      # Future articles (<slug>/article.md + cover.png)
 ```
 
 ---
@@ -57,8 +51,8 @@ All marketing copy and visual creatives are organized systematically:
 
 #### Day 1 (Tuesday): The Big Launch & Product Hunt Sprint
 - **00:01 PT (03:01 ET):** Product Hunt goes live. Post Maker's Comment immediately.
-- **08:15 ET:** Publish **Post 01: The Founder Launch Story** on LinkedIn with `design/social-banners/linkedin-post-graphic.png`. Place Chrome Web Store link in first comment.
-- **09:00 ET:** Publish the **7-Tweet Twitter/X Launch Thread** with `design/social-banners/twitter-card.png`.
+- **08:15 ET:** Publish **Post 01: The Founder Launch Story** on LinkedIn with `marketing/linkedin-posts/01-founder-launch-story/creative-1200x627.png`. Place Chrome Web Store link in first comment.
+- **09:00 ET:** Publish the **7-Tweet Twitter/X Launch Thread** with `marketing/twitter-posts/twitter-card.png`.
 - **09:30 ET:** Direct outreach to 15-20 friendly founders, colleagues, and early beta testers via WhatsApp, Slack, and Discord.
 - **13:00 ET:** Post mid-day milestone update on Product Hunt ranking (aiming for Top 5).
 - **All Day:** Reply to 100% of comments on Product Hunt, LinkedIn, and Twitter within 30 minutes.

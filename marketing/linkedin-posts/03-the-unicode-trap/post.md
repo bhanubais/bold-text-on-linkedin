@@ -1,9 +1,9 @@
 # LinkedIn Post 03: The Unicode Trap
 
-**File:** `marketing/linkedin-posts/03-the-unicode-trap.md`  
+**File:** `marketing/linkedin-posts/03-the-unicode-trap/post.md`  
 **Target Audience:** Accessibility advocates, content marketers, creators, and UX professionals.  
 **Strategic Framework:** Contrarian Exposure / Myth Buster (High Engagement).  
-**Visual Asset:** Screenshot comparison from `design/store-screenshots/screenshot-3-native-vs-unicode.png` or `design/social-banners/linkedin-post-graphic.png`.  
+**Visual Asset:** `design/store-screenshots/screenshot-3-real-vs-unicode.png` or `marketing/linkedin-posts/01-founder-launch-story/creative-1200x627.png`.  
 **Posting Time:** Tuesday, 8:30 AM ET.  
 
 ---

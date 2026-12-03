@@ -36,8 +36,8 @@ Acknowledge initialization by stating the current macro-state and the immediate 
    - Production extension code strictly lives in `/src/`.
    - Build archives live in `/dist/`.
    - Store copy and compliance documentation strictly in `/store-assets/`.
-   - Visual designs, banners, and screenshots strictly in `/design/`.
-   - Marketing campaigns, posts, and launch content strictly in `/marketing/`.
+   - Store listing & brand visual masters strictly in `/design/` (`store-screenshots/`, `promo-tiles/`, `assets/`).
+   - Marketing campaigns live as self-contained bundles in `/marketing/` (`linkedin-posts/<slug>/`, `twitter-posts/`, `product-hunt/`, `blog/`), keeping copy and campaign-specific artwork in the same folder.
    - The Swarm Brain lives in `/.ai/`.
 3. **Execution Runtime:** Standardize strictly on **Bun** (`bun test`). Node is deprecated.
 4. **Punctuation Standard:** Absolute zero tolerance for em-dashes (`—`) or en-dashes (`–`). Use clean punctuation: commas, periods, colons, parentheses, or simple hyphens (`-`).
@@ -62,15 +62,15 @@ Acknowledge initialization by stating the current macro-state and the immediate 
 | **Track 7: Hotfix & Browser QA** | `extension-debugger` | `/src/` & `/.ai/evals/` | `@.ai/agents/extension-debugger.md` | 🟢 Completed | Fixed v2.0.1 bold formatting & event/observer edge cases (`src/content.js`, `src/background.js`), added 6 TDD regression tests (13/13 passing in Bun), verified 0 extension console errors in live Chrome 158, and packaged `dist/LinkedIn-Rich-Text-Shortcuts-v2.0.1.zip`. |
 | **Track 8: CWS Banner Upgrade** | `brand-designer` | `/design/` | `@.ai/agents/brand-designer.md` | 🟢 Completed | Upgraded all 5 CWS 1280x800 screenshots + 3 promo tiles (440x280, 920x680, 1400x560) to studio-grade visuals outclassing `@competitors/banners/`, updated `design/README.md`, merged to `main`. |
 | **Track 9: CWS Description Rewrite** | `store-copywriter` | `/store-assets/` | `@.ai/agents/store-copywriter.md` | 🟢 Completed | Rewrote `store-assets/description.md` into tight, plain-text Chrome Web Store copy (121-char Short Description, 1,720-char Detailed Description, 212-char hook, zero Markdown, zero em/en-dashes), merged to `main`. |
-| **Track 10: Indirect LinkedIn Post & Visual** | `linkedin-campaign-lead` | `/design/social-banners/` & `/marketing/linkedin-posts/` | `@.ai/agents/linkedin-campaign-lead.md` | 🟢 Completed | Delivered `design/social-banners/linkedin-indirect-hook-1350x1500.png` (`1350x1500 px` Title + Picture fishing hook), cataloged in `design/README.md`, and authored `marketing/linkedin-posts/06-indirect-readability-post.md` (value-first copy, 5 hashtags, first-comment CWS URL). |
+| **Track 10: Indirect LinkedIn Post & Visual** | `linkedin-campaign-lead` | `/marketing/linkedin-posts/` | `@.ai/agents/linkedin-campaign-lead.md` | 🟢 Completed | Co-located campaign bundle in `marketing/linkedin-posts/06-indirect-readability-hook/`: `creative-1350x1500.png` (Title + Picture hook) + `post.md` (indirect copy, 5 hashtags, first-comment CWS URL), merged & consolidated into `/marketing/` topology. |
 
 ---
 
 ## 4. Current Working State & Active Branch
 
-- **Active Branch:** `feat/indirect-linkedin-campaign` (branched cleanly from `main`).
-- **Status:** Track 10 (`linkedin-campaign-lead`) 🟢 Completed.
-- **Immediate Next Step:** Founder reviews and merges `feat/indirect-linkedin-campaign` Pull Request into `main`, then publishes Post 06 with `linkedin-indirect-hook-1350x1500.png` and the First Comment CWS link.
+- **Active Branch:** `main`
+- **Status:** Tracks 1 through 10 completed and merged into `main`. All campaign artwork and copy are cleanly co-located inside `/marketing/` bundles, while `/design/` focuses strictly on store listings and brand masters. `bun test` passing (13/13).
+- **Immediate Founder Actions:** Publish `marketing/linkedin-posts/06-indirect-readability-hook/post.md` paired with `creative-1350x1500.png` and paste the First Comment URL after posting.
 
 
 

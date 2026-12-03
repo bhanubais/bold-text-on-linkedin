@@ -32,4 +32,9 @@ Ensure all social media creatives are correctly sized for each platform.
 ## Open Graph (Universal)
 | Asset | Dimensions |
 |---|---|
-| OG image | 1200×630 px |
+| OG image | 1200x630 px |
+
+## Output Storage Convention
+- Save social campaign creatives directly inside their paired campaign folder under `/marketing/<channel>/<campaign-slug>/` (co-located with `post.md` or `article.md`).
+- Reserve `/design/` exclusively for Chrome Web Store assets and master brand icons.
+

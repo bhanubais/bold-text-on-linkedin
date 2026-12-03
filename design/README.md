@@ -31,17 +31,13 @@ Upload all five `1280 x 800 px` PNG screenshots in the exact order below to maxi
 | `promo-tiles/large-promo-tile-920x680.png` | 920 x 680 px | Studio featured showcase with `Ctrl + B` / `Cmd + B` keycap bar and tilted glass-rimmed Before vs After LinkedIn cards. |
 | `promo-tiles/marquee-banner-1400x560.png` | 1400 x 560 px | Wide 2.5:1 editorial marquee with left-aligned headline, keycap bar, surface pills, and overlapping angled Before vs After LinkedIn cards on the right. |
 
-## Social Creatives & Brand Icon
+## Brand Icon & Campaign Creatives
 
 | File | Dimensions | Notes |
 |---|---:|---|
-| `social-banners/linkedin-indirect-hook-1350x1500.png` | 1350 x 1500 px | Tall 9:10 indirect LinkedIn feed fishing-hook graphic (`Why good posts get ignored.`), contrasting flat plain text vs scannable native bold visual anchors with tactile `Ctrl+B` / `Cmd+B` keycaps. |
-| `social-banners/linkedin-post-portrait.png` | 1167 x 1347 px | Portrait LinkedIn feed creative promoted from `/images/LinkedIn post.png`. |
-| `social-banners/linkedin-post-graphic.png` | 1200 x 627 px | Landscape LinkedIn social card. |
-| `social-banners/product-hunt-hero.png` | 1270 x 760 px | Product Hunt launch gallery hero banner. |
-| `social-banners/twitter-card.png` | 1200 x 675 px | X/Twitter launch card. |
-| `social-banners/carousel/carousel-slide-1.png` to `5.png` | 1080 x 1350 px | 5-slide LinkedIn PDF/carousel launch deck. |
 | `assets/icon.png` | 1024 x 1024 px | High-resolution master icon source (`src/icons/icon-128.png` used in store pills). |
+
+Channel-specific campaign artwork (LinkedIn posts, carousels, X cards, Product Hunt hero) is co-located directly alongside its copy inside [`/marketing/`](../marketing/README.md) so every campaign bundle stays self-contained.
 
 ## Source Archive
 
