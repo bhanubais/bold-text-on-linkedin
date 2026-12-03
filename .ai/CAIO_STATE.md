@@ -63,14 +63,15 @@ Acknowledge initialization by stating the current macro-state and the immediate 
 | **Track 8: CWS Banner Upgrade** | `brand-designer` | `/design/` | `@.ai/agents/brand-designer.md` | 🟢 Completed | Upgraded all 5 CWS 1280x800 screenshots + 3 promo tiles (440x280, 920x680, 1400x560) to studio-grade visuals outclassing `@competitors/banners/`, updated `design/README.md`, merged to `main`. |
 | **Track 9: CWS Description Rewrite** | `store-copywriter` | `/store-assets/` | `@.ai/agents/store-copywriter.md` | 🟢 Completed | Rewrote `store-assets/description.md` into tight, plain-text Chrome Web Store copy (121-char Short Description, 1,720-char Detailed Description, 212-char hook, zero Markdown, zero em/en-dashes), merged to `main`. |
 | **Track 10: Indirect LinkedIn Post & Visual** | `linkedin-campaign-lead` | `/marketing/linkedin-posts/` | `@.ai/agents/linkedin-campaign-lead.md` | 🟢 Completed | Co-located campaign bundle in `marketing/linkedin-posts/06-indirect-readability-hook/`: `creative-1350x1500.png` (Title + Picture hook) + `post.md` (indirect copy, 5 hashtags, first-comment CWS URL), merged & consolidated into `/marketing/` topology. |
+| **Track 11: Website v2.0.1 Sync & Welcome UX** | `web-architect` | `/docs/` | `@.ai/agents/web-architect.md` | 🟢 Completed | Synced `/docs/` strictly to `v2.0.1` (`Under 30 KB`, changelog, privacy, support), integrated all 5 Track 8 studio screenshots into `/docs/assets/` and site sections, built `docs/welcome.html` + smart installed-state CTA swapping on `docs/index.html`, verified in Chrome (`Profile 4`) across desktop/mobile with 13/13 Bun tests passing. |
 
 ---
 
 ## 4. Current Working State & Active Branch
 
-- **Active Branch:** `main`
-- **Status:** Tracks 1 through 10 completed and merged into `main`. All campaign artwork and copy are cleanly co-located inside `/marketing/` bundles, while `/design/` focuses strictly on store listings and brand masters. `bun test` passing (13/13).
-- **Immediate Founder Actions:** Publish `marketing/linkedin-posts/06-indirect-readability-hook/post.md` paired with `creative-1350x1500.png` and paste the First Comment URL after posting.
+- **Active Branch:** `feat/website-v2.0.1-welcome` (branched cleanly from `main` `f8b53dc`).
+- **Status:** Track 11 (`web-architect`) completed for `/docs/` only (`v2.0.1` stays frozen in `/src/` while under CWS review). `bun test` passing (13/13), Chrome (`Profile 4`) QA passing with 0 console errors, pushed to `feat/website-v2.0.1-welcome`.
+- **Immediate Founder Actions:** Review and merge the Pull Request for `feat/website-v2.0.1-welcome` into `main`.
 
 
 

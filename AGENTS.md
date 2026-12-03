@@ -13,6 +13,7 @@ End-to-End Venture: this project spans engineering, Chrome Web Store listing, ma
 - `/marketing/`: Self-contained campaign bundles (`linkedin-posts/<campaign-slug>/`, `twitter-posts/`, `product-hunt/`, `blog/`). Copy AND campaign-specific creatives live together inside each campaign directory.
 - `/design/`: Store listing & brand masters (`store-screenshots/`, `promo-tiles/`, `assets/`). Do NOT place channel-specific social post images here.
 - `/store-assets/`: Chrome Web Store listing copy, privacy policy, changelog.
+- `/docs/`: Official GitHub Pages website and onboarding experience.
 - `/images/`: Legacy assets from v1 (preserved for reference).
 - `/.ai/`: The Swarm Brain. Agent infrastructure, personas, skills, state.
 
