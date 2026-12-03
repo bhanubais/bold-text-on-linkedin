@@ -1,47 +1,53 @@
-# Agent State: Creative Director & Brand Designer (Asset Remediation Phase)
+# Agent State: Creative Director & Brand Designer (Track 8: Competitor-Grade Banner Suite)
 
 **Agent Identifier:** `brand-designer`  
 **Domain Scope:** `/design/`  
-**Active Branch:** `feat/design-assets-migration`  
-**Status:** 🟢 Completed (Original 3D Masters Promoted)  
+**Active Branch:** `feat/upgraded-cws-banners`  
+**Status:** 🟢 Completed (Track 8: Competitor-Grade CWS Banners)  
 
 ---
 
-## Remediation Mandate & Invariants
-1. **Zero Synthetic HTML Screenshots:** Delete `design/render-all.ps1` and all low-quality HTML-rendered PNGs.
-2. **Promote Original 3D Masters from `/images/`:**
-   - The original assets contain authentic 3D glossy keycaps (`Ctrl + B`), real LinkedIn post cards, and professional typography. They are the single source of truth.
-3. **Punctuation Standard:** Strictly zero em-dashes (`-`) or en-dashes (`-`). Clean colons, commas, or standard hyphens (`-`).
+## Track 8 Mandate & Invariants
+1. **Outclass Competitor Benchmarks (`@competitors/banners/banner-1.png` to `banner-5.png`):**
+   - Adopt and elevate the studio visual grammar: saturated rich gradients with subtle dot-grid texture, top-center glassmorphic brand pill, mixed bold geometric sans + italic serif editorial headlines with hand-drawn underline swooshes, tilted glass-rimmed LinkedIn UI cards, crisp floating callout badges, and tactile 3D keycaps.
+   - Beat the competitor on strategic truth and clarity: position **1-keystroke native bold (`Ctrl+B` / `Cmd+B`)** against bloated toolbars and broken fake Unicode fonts.
+2. **Product & Compliance Constraints (Non-Negotiable):**
+   - **Bold-Only:** Only bold formatting (`Ctrl+B` Windows/Linux, `Cmd+B` macOS). NEVER advertise italic, underline, strikethrough, multiple fonts, or non-LinkedIn platforms.
+   - **Clean Punctuation:** Strictly zero em-dashes or en-dashes anywhere in banner copy or documentation.
+   - **Runtime:** Use Bun (`bun run`, `bun test`) or headless Chrome/Edge already on system via a Bun script if rendering HTML/SVG studio compositions to exact pixel PNGs. Do not install Node packages globally or leave bloated build artifacts behind.
+3. **Mandatory Visual Self-Inspection:**
+   - View EVERY output PNG via `view_file` after generation and verify zero text clipping, zero overlaps, crisp 1280x800 / promo dimensions, and clear visual superiority over `@competitors/banners/`.
 
 ---
 
 ## Active Task Queue
 
-- [x] **Task 1: Clean Synthetic Artifacts**
-  - Delete `design/render-all.ps1` and purge all amateur HTML screenshot assets.
+- [x] **Task 1: Competitive Visual Audit & Studio Template Architecture**
+  - Inspect `@competitors/banners/banner-1.png` through `banner-5.png` and `/design/store-screenshots/` side by side.
+  - Set up a clean studio HTML/SVG + headless Chrome/Chromium render pipeline (driven by Bun) to produce exact pixel-dimension PNGs (`1280x800`, `440x280`, `920x680`, `1400x560`) with crisp typography, glassmorphic cards, dot-grid gradients, and 3D keycaps.
 
-- [x] **Task 2: Promote & Standardize Promotional Tiles (`/design/promo-tiles/`)**
-  - **Small Promo Tile (440×280 px):** Copy directly from `/images/Make LinkedIn Posts Stand Out-440x280.png`.
-  - **Large Promo Tile (920×680 px):** Scale/composite directly from `/images/Make LinkedIn Posts Stand Out.png` (1571×1001) using high-quality bicubic sampling in Bun/.NET.
-  - **Marquee Banner (1400×560 px):** Composite and scale from `/images/Bold Text on LinkedIn-1.png` (1586×992).
+- [x] **Task 2: Render 5 Studio-Grade CWS Store Screenshots (`1280x800 px` in `/design/store-screenshots/`)**
+  - **`screenshot-1-hero-shortcut.png` (LinkedIn Blue Gradient):** Hero Before vs After LinkedIn post cards, tactile 3D `Ctrl + B` / `Cmd + B` keycaps, headline `Native` *`bold`* `for LinkedIn`.
+  - **`screenshot-2-workflow-speed.png` (Deep Cobalt Gradient):** Live LinkedIn composer showing 3-step zero-clutter workflow (`Select text` -> `Press Ctrl+B / Cmd+B` -> `Instant bold`), headline `One shortcut.` *`Zero`* `toolbars.`
+  - **`screenshot-3-real-vs-unicode.png` (Contrast Dark Slate/Coral-Blue Split):** Why native `<strong>` beats fake Unicode fonts (searchable, screen-reader accessible, clean LinkedIn typography), headline `Real bold.` *`Never`* `fake Unicode.`
+  - **`screenshot-4-works-everywhere.png` (Emerald Teal Gradient):** Cascading LinkedIn UI cards proving support across Feed posts, Comments, Groups, and Direct Messages (Windows, macOS, Linux), headline `Bold text` *`everywhere`* `on LinkedIn`.
+  - **`screenshot-5-privacy-lightweight.png` (Obsidian Navy Gradient):** Glassmorphic trust & speed bento (`< 30 KB`, `Zero trackers`, `100% Free & Open Source`, `Manifest V3`), headline `Built for` *`speed`* `and privacy`.
 
-- [x] **Task 3: Promote & Standardize Store Screenshots (`/design/store-screenshots/`)**
-  - **Screenshot 1 (1280×800 px):** Copy directly from `/images/Bold Text on LinkedIn-1-1280x880.png` (verified exact dimensions: 1280×800 px). Rename to `screenshot-1-hero-shortcut.png`.
-  - **Screenshot 2 (1280×800 px):** Copy directly from `/images/LinkedIn Bold Formatting Before and After-1280x800.png` (verified exact dimensions: 1280×800 px). Rename to `screenshot-2-before-after.png`.
-  - **Screenshot 3 (1280×800 px):** Real editor composition from `/images/Screenshot 2026-10-07 135444.png` on brand gradient background. Rename to `screenshot-3-in-situ-editor.png`.
+- [x] **Task 3: Upgrade CWS Promotional Tiles (`/design/promo-tiles/`)**
+  - **`small-promo-tile-440x280.png` (440x280 px):** Bold, legible at small size, 3D `Ctrl+B` keycaps + `Native Bold on LinkedIn` punchy framing.
+  - **`large-promo-tile-920x680.png` (920x680 px):** Studio-grade featured showcase matching Screenshot 1-5 visual system.
+  - **`marquee-banner-1400x560.png` (1400x560 px):** Wide editorial showcase with Before/After card + tactile 3D keycaps + LinkedIn coverage pills.
 
-- [x] **Task 4: Social Media Creatives (`/design/social-banners/`)**
-  - **LinkedIn Post Creative (1167×1347 px):** Copy `/images/LinkedIn post.png` to `/design/social-banners/linkedin-post-portrait.png`.
-  - Twitter card and Product Hunt hero were not part of the remediation mandate and remain unchanged.
-
-- [x] **Task 5: Master Catalog Documentation & PR Readiness**
-  - Re-write `/design/README.md` to catalog all authentic 3D assets with exact pixel dimensions and upload guidance.
-  - Mark this file complete and update active status in `@AGENTS.md`.
+- [x] **Task 4: Visual QA, Catalog Update & Clean Branch Delivery**
+  - Verify exact PNG pixel dimensions for every file in `/design/store-screenshots/` and `/design/promo-tiles/`.
+  - Visually inspect every single rendered PNG with `view_file` and iterate if any card alignment, font kerning, contrast, or glow looks inferior to `@competitors/banners/`.
+  - Update `/design/README.md` with the new 5-banner upload order, exact dimensions, and strategic positioning notes.
+  - Clean up any temporary intermediate HTML/build files (keep `/design/` neat), run `bun test`, update state files + `AGENTS.md`, commit cleanly on `feat/upgraded-cws-banners`, push with `git push -u origin feat/upgraded-cws-banners`, and provide the PR URL.
 
 ---
 
 ## Execution Log
 - *[Phase 0]* Remediation mandate initialized by Chief AI Officer on branch `feat/design-assets-migration`.
-
 - [2026-11-13 11:49 UTC] Completed asset remediation, confirmed output dimensions, removed synthetic promotional and store screenshot PNGs and render script, rewrote the design catalog.
-
+- *[Track 8]* Re-provisioned by Chief AI Officer on branch `feat/upgraded-cws-banners` after competitor benchmark analysis (`@competitors/banners/`).
+- [2026-12-03 11:45 UTC] Rendered 5 studio-grade 1280x800 CWS store screenshots and 3 upgraded promo tiles (440x280, 920x680, 1400x560) via Bun + headless Edge CDP using localized `Plus Jakarta Sans`, `Instrument Serif`, and `Inter` fonts. Visually inspected every PNG via `view_file`, refined cursor placement, Unicode breakdown visual, Bento vertical spacing, and swoosh clearances, updated `design/README.md`, verified dimensions and `bun test` (7/7 pass), and pushed `feat/upgraded-cws-banners`.
