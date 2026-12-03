@@ -15,3 +15,4 @@ Thumbs.db
 # Agent scratch files (keep .ai/ tracked)
 AGENTS.md
 .ai/agents/*.tmp
+competitors/
