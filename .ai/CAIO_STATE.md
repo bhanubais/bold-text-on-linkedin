@@ -3,7 +3,7 @@
 **Role:** Chief AI Officer (CAIO) & Enterprise System Architect  
 **Project:** LinkedIn Rich Text Shortcuts  
 **Scope Classification:** End-to-End Venture  
-**Last Synchronized:** 2026-11-13  
+**Last Synchronized:** 2026-12-03  
 
 ---
 
@@ -59,12 +59,15 @@ Acknowledge initialization by stating the current macro-state and the immediate 
 | **Track 4: Growth Marketing** | `growth-hacker` | `/marketing/` | `@.ai/agents/growth-hacker.md` | 🟢 Completed | 5 LinkedIn posts, Twitter 7-tweet launch thread, complete Product Hunt launch kit, and Day 1-14 master playbook in `marketing/README.md`. |
 | **Track 5: Repository Documentation** | `docs-copywriter` | Root `/` | `@.ai/agents/docs-copywriter.md` | 🟢 Completed | Official root `README.md`: High-visibility hero banner + badges + Unicode Trap comparison + shortcut table + Bun developer quickstart + architecture & privacy disclosures. |
 | **Track 6: Web Systems & GitHub Pages** | `web-architect` | `/docs/` | `@.ai/agents/web-architect.md` | 🟢 Completed | Polished static website in `/docs/` with uncluttered single-line header, 4-item core nav, high-res 1571x1001 hero graphic, and live interactive shortcut simulator. |
+| **Track 7: Hotfix & Browser QA** | `extension-debugger` | `/src/` & `/.ai/evals/` | `@.ai/agents/extension-debugger.md` | 🟢 Completed | Fixed v2.0.1 bold formatting & event/observer edge cases (`src/content.js`, `src/background.js`), added 6 TDD regression tests (13/13 passing in Bun), verified 0 extension console errors in live Chrome 158, and packaged `dist/LinkedIn-Rich-Text-Shortcuts-v2.0.1.zip`. |
 
 ---
 
 ## 4. Current Working State & Active Branch
 
-- **Active Branch:** `feat/website-header-hero-refinement`
-- **Status:** All website header & hero refinements completed and visually verified across desktop and mobile viewports.
-- **Immediate Founder Action:** Push branch and open Pull Request #3 on GitHub to merge into `main` and earn event points.
+- **Active Branch:** `feat/fix-console-errors`
+- **Status:** Hotfix `v2.0.1` verified in live Chrome & `bun test` (13/13 passing), packaged at `dist/LinkedIn-Rich-Text-Shortcuts-v2.0.1.zip`.
+- **Immediate Founder Actions:**
+  1. Review and merge Pull Request for `feat/fix-console-errors` into `main`.
+  2. Upload `dist/LinkedIn-Rich-Text-Shortcuts-v2.0.1.zip` to the Chrome Web Store Developer Dashboard.
 

@@ -99,7 +99,7 @@ test("Manifest V3 compliance: validate manifest structure, icons, and safe brows
   assert.equal(manifest.manifest_version, 3);
   assert.ok(manifest.name && manifest.name.length <= 45);
   assert.ok(manifest.description && manifest.description.length <= 132);
-  assert.equal(manifest.version, "2.0.0");
+  assert.equal(manifest.version, "2.0.1");
 
   // Icons validation
   assert.ok(manifest.icons);
@@ -392,3 +392,248 @@ test("Edge cases: handle empty selection, rapid repeated presses, and non-throwi
     content.handleKeyDown({ ctrlKey: true, key: "b", target: null }, fakeDoc);
   });
 });
+
+test("Regression: should still apply bold via execCommand when beforeinput is canceled without formatting", () => {
+  const content = require(CONTENT_SCRIPT_PATH);
+  const prevInputEvent = globalThis.InputEvent;
+  if (typeof globalThis.InputEvent !== "function") {
+    globalThis.InputEvent = function MockInputEvent(type, init) {
+      this.type = type;
+      Object.assign(this, init);
+    };
+  }
+
+  try {
+    const fakeEditor = createMockElement({
+      attributes: { contenteditable: "true", role: "textbox" },
+      isContentEditable: true,
+    });
+    // Simulate an editor/listener that calls preventDefault() on untrusted beforeinput without applying bold
+    fakeEditor.dispatchEvent = () => false;
+
+    let execCommandCount = 0;
+    const fakeDoc = {
+      execCommand(cmd) {
+        if (cmd === "bold") {
+          execCommandCount++;
+          return true;
+        }
+        return false;
+      },
+    };
+
+    const fakeEvent = {
+      ctrlKey: true,
+      metaKey: false,
+      altKey: false,
+      shiftKey: false,
+      key: "b",
+      target: fakeEditor,
+      preventDefault() {},
+      stopPropagation() {},
+    };
+
+    content.handleKeyDown(fakeEvent, fakeDoc);
+    assert.equal(execCommandCount, 1);
+  } finally {
+    if (prevInputEvent === undefined) {
+      delete globalThis.InputEvent;
+    } else {
+      globalThis.InputEvent = prevInputEvent;
+    }
+  }
+});
+
+test("Regression: should prevent default on key-repeat Ctrl+B without strobing bold formatting", () => {
+  const content = require(CONTENT_SCRIPT_PATH);
+
+  const fakeEditor = createMockElement({
+    attributes: { contenteditable: "true", role: "textbox" },
+    isContentEditable: true,
+  });
+
+  let execCommandCount = 0;
+  let prevented = 0;
+  let stopped = 0;
+  const fakeDoc = {
+    execCommand(cmd) {
+      if (cmd === "bold") {
+        execCommandCount++;
+        return true;
+      }
+      return false;
+    },
+  };
+
+  const repeatEvent = {
+    ctrlKey: true,
+    metaKey: false,
+    altKey: false,
+    shiftKey: false,
+    repeat: true,
+    key: "b",
+    target: fakeEditor,
+    preventDefault() {
+      prevented++;
+    },
+    stopPropagation() {
+      stopped++;
+    },
+  };
+
+  content.handleKeyDown(repeatEvent, fakeDoc);
+  assert.equal(prevented, 1);
+  assert.equal(stopped, 1);
+  assert.equal(execCommandCount, 0);
+});
+
+test("Regression: should ignore IME composition events (isComposing or keyCode 229)", () => {
+  const content = require(CONTENT_SCRIPT_PATH);
+
+  assert.equal(
+    content.isBoldShortcut({
+      ctrlKey: true,
+      metaKey: false,
+      altKey: false,
+      shiftKey: false,
+      isComposing: true,
+      key: "b",
+    }),
+    false,
+  );
+  assert.equal(
+    content.isBoldShortcut({
+      ctrlKey: true,
+      metaKey: false,
+      altKey: false,
+      shiftKey: false,
+      keyCode: 229,
+      key: "b",
+    }),
+    false,
+  );
+});
+
+test("Regression: should resolve Shadow DOM editor via composedPath when event.target is retargeted", () => {
+  const content = require(CONTENT_SCRIPT_PATH);
+
+  const shadowHost = createMockElement({
+    tagName: "linkedin-composer",
+    isContentEditable: false,
+  });
+  const shadowEditable = createMockElement({
+    attributes: { contenteditable: "true", role: "textbox" },
+    isContentEditable: true,
+  });
+
+  let execCommandCount = 0;
+  const fakeDoc = {
+    execCommand(cmd) {
+      if (cmd === "bold") {
+        execCommandCount++;
+        return true;
+      }
+      return false;
+    },
+  };
+
+  const shadowEvent = {
+    ctrlKey: true,
+    metaKey: false,
+    altKey: false,
+    shiftKey: false,
+    key: "b",
+    target: shadowHost,
+    composedPath() {
+      return [shadowEditable, shadowHost];
+    },
+    preventDefault() {},
+    stopPropagation() {},
+  };
+
+  content.handleKeyDown(shadowEvent, fakeDoc);
+  assert.equal(execCommandCount, 1);
+});
+
+test("Regression: should exclude hidden Quill clipboard helper (.ql-clipboard) from editor detection", () => {
+  const content = require(CONTENT_SCRIPT_PATH);
+
+  const qlClipboard = createMockElement({
+    attributes: {
+      class: "ql-clipboard",
+      contenteditable: "true",
+      tabindex: "-1",
+    },
+    isContentEditable: true,
+  });
+
+  assert.equal(content.findLinkedInEditor(qlClipboard), null);
+});
+
+test("Regression: background.js registers MV3 listeners safely without console.log or uncaught errors", () => {
+  const bgCode = fs.readFileSync(BACKGROUND_SCRIPT_PATH, "utf8");
+  assert.equal(/console\.log\s*\(/.test(bgCode), false);
+  assert.equal(bgCode.includes("\u2014"), false);
+  assert.equal(bgCode.includes("\u2013"), false);
+
+  const contentCode = fs.readFileSync(CONTENT_SCRIPT_PATH, "utf8");
+  assert.equal(contentCode.includes("\u2014"), false);
+  assert.equal(contentCode.includes("\u2013"), false);
+
+  let clickHandler = null;
+  let installHandler = null;
+  const createdUrls = [];
+
+  const prevChrome = globalThis.chrome;
+  globalThis.chrome = {
+    action: {
+      onClicked: {
+        addListener(fn) {
+          clickHandler = fn;
+        },
+      },
+    },
+    runtime: {
+      onInstalled: {
+        addListener(fn) {
+          installHandler = fn;
+        },
+      },
+      getManifest() {
+        return {};
+      },
+      lastError: null,
+    },
+    tabs: {
+      create(opts) {
+        createdUrls.push(opts.url);
+        return Promise.reject(new Error("Tab closed"));
+      },
+    },
+  };
+
+  try {
+    delete require.cache[require.resolve(BACKGROUND_SCRIPT_PATH)];
+    require(BACKGROUND_SCRIPT_PATH);
+    assert.equal(typeof clickHandler, "function");
+    assert.equal(typeof installHandler, "function");
+
+    assert.doesNotThrow(() => {
+      clickHandler({});
+      installHandler({ reason: "install" });
+      installHandler({ reason: "update" });
+    });
+
+    assert.deepEqual(createdUrls, [
+      "https://bhanubais.github.io/bold-text-on-linkedin/",
+      "https://bhanubais.github.io/bold-text-on-linkedin/",
+    ]);
+  } finally {
+    if (prevChrome === undefined) {
+      delete globalThis.chrome;
+    } else {
+      globalThis.chrome = prevChrome;
+    }
+  }
+});
+

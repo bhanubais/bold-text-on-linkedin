@@ -1,6 +1,6 @@
 {
   "name": "linkedin-rich-text-shortcuts",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": true,
   "scripts": {
     "test": "bun test ./.ai/evals/content-script.test.js",
