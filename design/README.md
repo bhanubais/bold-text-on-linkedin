@@ -35,6 +35,7 @@ Upload all five `1280 x 800 px` PNG screenshots in the exact order below to maxi
 
 | File | Dimensions | Notes |
 |---|---:|---|
+| `social-banners/linkedin-indirect-hook-1350x1500.png` | 1350 x 1500 px | Tall 9:10 indirect LinkedIn feed fishing-hook graphic (`Why good posts get ignored.`), contrasting flat plain text vs scannable native bold visual anchors with tactile `Ctrl+B` / `Cmd+B` keycaps. |
 | `social-banners/linkedin-post-portrait.png` | 1167 x 1347 px | Portrait LinkedIn feed creative promoted from `/images/LinkedIn post.png`. |
 | `social-banners/linkedin-post-graphic.png` | 1200 x 627 px | Landscape LinkedIn social card. |
 | `social-banners/product-hunt-hero.png` | 1270 x 760 px | Product Hunt launch gallery hero banner. |
