@@ -6,12 +6,13 @@ Ensure all social media creatives are correctly sized for each platform.
 ## LinkedIn
 | Asset | Dimensions | Aspect Ratio |
 |---|---|---|
-| Single image post | 1200×1200 px | 1:1 |
-| Landscape post | 1200×627 px | 1.91:1 |
-| Portrait/carousel | 1080×1350 px | 4:5 |
-| Company logo | 300×300 px | 1:1 |
-| Banner | 1584×396 px | 4:1 |
-| Article cover | 1280×720 px | 16:9 |
+| Single image post | 1200x1200 px | 1:1 |
+| Landscape post | 1200x627 px | 1.91:1 |
+| Portrait/carousel | 1080x1350 px | 4:5 |
+| Tall feed showcase | 1350x1500 px | 9:10 |
+| Company logo | 300x300 px | 1:1 |
+| Banner | 1584x396 px | 4:1 |
+| Article cover | 1280x720 px | 16:9 |
 
 ## Twitter/X
 | Asset | Dimensions | Aspect Ratio |

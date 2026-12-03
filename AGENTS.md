@@ -46,6 +46,7 @@ End-to-End Venture: this project spans engineering, Chrome Web Store listing, ma
 | Repository & Docs Copywriter | Root `/` | `@.ai/agents/docs-copywriter.md` | 🟢 Completed |
 | Web Systems Architect | `/docs/` | `@.ai/agents/web-architect.md` | 🟢 Completed |
 | Extension Debugger & QA Engineer | `/src/` & `/.ai/evals/` | `@.ai/agents/extension-debugger.md` | 🟢 Completed |
+| LinkedIn Campaign Designer & Copywriter | `/design/social-banners/` & `/marketing/linkedin-posts/` | `@.ai/agents/linkedin-campaign-lead.md` | 🟢 Completed |
 
 ## Persona Library
 See `/.ai/personas/` for available expert mindsets.
