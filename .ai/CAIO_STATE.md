@@ -69,9 +69,7 @@ Acknowledge initialization by stating the current macro-state and the immediate 
 
 ## 4. Current Working State & Active Branch
 
-- **Active Branch:** `feat/website-v2.0.1-welcome` (branched cleanly from `main` `f8b53dc`).
-- **Status:** Track 11 (`web-architect`) completed for `/docs/` only (`v2.0.1` stays frozen in `/src/` while under CWS review). `bun test` passing (13/13), Chrome (`Profile 4`) QA passing with 0 console errors, pushed to `feat/website-v2.0.1-welcome`.
-- **Immediate Founder Actions:** Review and merge the Pull Request for `feat/website-v2.0.1-welcome` into `main`.
-
-
+- **Active Branch:** `main`
+- **Status:** Tracks 1 through 11 completed and merged into `main`. Extension `v2.0.1` stays frozen in `/src/` and `dist/LinkedIn-Rich-Text-Shortcuts-v2.0.1.zip` (awaiting Chrome Web Store review), while `/docs/` is synced to `v2.0.1` with Track 8 studio screenshots, `docs/welcome.html`, and smart installed-state UX on `docs/index.html`. `bun test` passing (13/13).
+- **Immediate Founder Actions:** Verify live GitHub Pages deployment (`https://bhanubais.github.io/bold-text-on-linkedin/` and `welcome.html`), and publish `marketing/linkedin-posts/06-indirect-readability-hook/post.md` paired with `creative-1350x1500.png` with the First Comment URL.
 
