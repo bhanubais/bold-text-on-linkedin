@@ -5,22 +5,30 @@ Optimize the Chrome Web Store listing for discoverability, conversion, and trust
 
 ## Store Listing Anatomy
 
-### Short Description (≤132 characters)
-- Must contain primary keyword.
-- Clear value prop in one sentence.
-- Example: "Add bold text formatting to LinkedIn posts with Ctrl+B. Select, bold, done."
+### Short Description (132 characters max)
+- Must contain primary keyword (`LinkedIn`, `bold`, `Ctrl+B`, `Cmd+B`).
+- Clear value prop in one punchy sentence, plain text only.
+- Target: 115-130 characters.
 
-### Detailed Description
-- Lead with the problem (LinkedIn doesn't support Ctrl+B natively).
-- Follow with the solution (this extension fixes that, in one shortcut).
-- Bullet the features clearly.
-- End with trust signals: open source (if applicable), minimal permissions, no data collection.
-- Target keywords: LinkedIn bold, bold text LinkedIn, LinkedIn formatting, Ctrl B LinkedIn.
+### Detailed Description (STRICTLY PLAIN TEXT ONLY)
+- **CRITICAL RENDERING RULE:** Chrome Web Store does NOT support Markdown. NEVER include `**bold**`, `### headings`, `| tables |`, `` `backticks` ``, or `---` horizontal rules inside CWS listing text. Raw Markdown renders as literal characters and looks broken.
+- **Plain-Text Formatting Grammar:**
+  - Section headers in clean ALL CAPS or Title Case followed by a blank line (e.g., `HOW IT WORKS`, `WHY NATIVE BOLD MATTERS`).
+  - Clean Unicode bullet points (`•`) or numbered steps (`1.`, `2.`, `3.`).
+  - Double line breaks between sections for airy mobile and desktop readability.
+- **Above-the-Fold Hook (First 200-300 chars):** State the exact core promise immediately in lines 1-2 before CWS collapses the rest behind "See more".
+- **Concise Length Target:** 1,100 to 1,800 characters total (punchy, zero filler, scannable in 5 seconds). Avoid repetitive walls of text or bloated FAQ essays.
+- **Truth & Precision:**
+  - Bold-only (`Ctrl+B` Windows/Linux, `Cmd+B` macOS). Never claim italic or underline.
+  - Under 30 KB bundle size, zero Chrome API permissions requested (`permissions: []`), runs locally only on `https://www.linkedin.com/*`, zero tracking.
+- **Deliverable Format in `store-assets/description.md`:** Place both the Short Description and Detailed Description inside clean ```text``` code fences so the founder can copy-paste verbatim into the Chrome Developer Dashboard without any Markdown leakage.
 
-### Screenshots (1280×800 or 640×400)
-- Screenshot 1: Hero — show the value prop in action (before/after bold).
-- Screenshot 2: How it works — select → Ctrl+B → done.
-- Screenshot 3: Trust — minimal permissions, lightweight.
+### Screenshots (1280x800 or 640x400)
+- Screenshot 1: Hero value prop (Native bold, Before vs After, Ctrl+B / Cmd+B).
+- Screenshot 2: Workflow speed (One shortcut, Zero toolbars).
+- Screenshot 3: Real bold vs Fake Unicode (Searchable & accessible).
+- Screenshot 4: Universal LinkedIn coverage (Posts, Comments, Groups, Messages).
+- Screenshot 5: Privacy & speed (< 30 KB, zero trackers, Manifest V3).
 - Max 5 screenshots. Each must be self-explanatory without reading the description.
 
 ### Category

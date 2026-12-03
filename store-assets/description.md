@@ -1,79 +1,47 @@
 # Chrome Web Store Listing: LinkedIn Rich Text Shortcuts
 
-## Short Description (≤132 characters)
-Add bold text on LinkedIn with Ctrl+B or Cmd+B. Highlight text, hit the shortcut, and format posts or comments in one second.
+Copy and paste the plain-text blocks below directly into the Chrome Developer Dashboard. Both blocks contain plain text only with zero Markdown formatting.
 
-*(Character count: 125 / 132)*
+## Short Description
 
----
+Character count: 121 / 132
+
+```text
+Add native bold text on LinkedIn with Ctrl+B or Cmd+B. Format posts, comments, and messages fast with zero Unicode hacks.
+```
 
 ## Detailed Description
 
-You're drafting a LinkedIn post. You want a key takeaway to stand out. Naturally, you highlight the line and press **Ctrl+B** (or **Cmd+B** on a Mac).
+Character count: 1720 / 16000 (Target: 1,100 to 1,800 characters)
 
-Nothing happens.
+```text
+Make your LinkedIn posts easier to read with native Ctrl+B (Windows/Linux) and Cmd+B (macOS) bold formatting.
+Highlight text, hit the shortcut, and format in one second. No toolbar clutter. No fake Unicode fonts.
 
-LinkedIn's web editor still doesn't support the standard keyboard shortcut for bold text.
+LinkedIn's editor doesn't give you a built-in keyboard shortcut for bold. Leaving your draft for a font generator wastes time and breaks accessibility. This extension fixes that with one keystroke.
 
-To format text today, most people leave LinkedIn, open a third-party font generator tab, paste their draft, copy weird Unicode symbols, and paste them back.
+HOW IT WORKS
 
-That wastes time. Worse, those fake Unicode fonts break screen readers for visually impaired colleagues and scramble LinkedIn's search index.
+1. Highlight any text in a LinkedIn post, comment, or message.
+2. Press Ctrl+B (Windows/Linux) or Cmd+B (macOS).
+3. Your text turns bold right away. Press the shortcut again to remove bold.
 
-**LinkedIn Rich Text Shortcuts fixes this with one keystroke.**
+WHY NATIVE BOLD BEATS UNICODE
 
-Highlight your text, hit **Ctrl+B** (or **Cmd+B** on Mac), and your words turn bold immediately. Hit the shortcut again to remove bold. That's all there is to it.
+• Real, searchable text: Triggers LinkedIn's built-in rich text editor instead of pasting fake math symbols. Screen readers read your posts properly, and LinkedIn search still indexes every word.
+• Built for LinkedIn's editor: LinkedIn only supports bold natively (no italic or underline). We don't inject Unicode hacks to fake other styles, so your formatting stays clean everywhere.
+• Works across LinkedIn: Format feed posts, post drafts, comment boxes, replies, and direct messages.
+• Zero setup: Install it and start typing. No accounts, no popups, no extra toolbars.
 
----
+KEYBOARD SHORTCUTS
 
-### How to Use It in 3 Steps
+• Windows / Linux: Ctrl + B (toggle bold)
+• macOS: Cmd + B (toggle bold)
 
-1. Highlight any text inside a LinkedIn post or comment.
-2. Press **Ctrl+B** (Windows/Linux) or **Cmd+B** (macOS).
-3. Your text turns bold instantly. Hit it again to unbold.
+PRIVACY & TRUST
 
----
-
-### Core Features
-
-- **True Native Bold (No Fake Unicode):** Unlike external font tools that paste pseudo-mathematical symbols, this extension triggers LinkedIn's built-in rich text editor. Your text stays accessible, screen-reader friendly, and fully searchable on LinkedIn.
-- **Mac & PC Support:** Native support for both **Ctrl+B** (Windows & Linux) and **Cmd+B** (macOS).
-- **Universal Editor Support:** Works across LinkedIn feed posts, post drafts, comment boxes, replies, and direct messages.
-- **Instant Speed:** Built with clean JavaScript and zero external libraries. Weighs under 50 KB so your browser stays fast.
-- **Zero Data Collection:** We don't read your posts, collect keystrokes, track analytics, or sell ads. What you type stays private on your machine.
-
----
-
-### Keyboard Shortcut Quick Reference
-
-| Operating System | Shortcut | Action |
-|---|---|---|
-| **Windows / Linux** | `Ctrl + B` | Toggle bold on selected text |
-| **macOS** | `Cmd + B` | Toggle bold on selected text |
-
----
-
-### Frequently Asked Questions
-
-**Does this work on Mac?**  
-Yes. Press **Cmd+B** just like you do in Google Docs, Word, or Slack.
-
-**Does this work in comments and messages?**  
-Yes. It works in LinkedIn post creators, comment boxes, replies, and message threads.
-
-**Why doesn't this extension support italics or underline?**  
-LinkedIn's editor only supports bold formatting natively. Tools that offer italics or underline use fake Unicode character hacks. Those hacks break screen readers and hurt search ranking. We stick strictly to what LinkedIn's editor natively supports so your posts stay clean.
-
-**Does this extension collect or view my data?**  
-No. The extension runs 100% locally in your browser. It doesn't send data anywhere, doesn't use cookies, and doesn't connect to external servers.
-
-**Do I need an account or subscription?**  
-No. Install the extension and start formatting right away. No sign-ups, no fees.
-
----
-
-### Privacy & Trust
-
-- **Minimal Permissions:** Only requests access to `https://www.linkedin.com/*` so the shortcut works when you type.
-- **No Remote Code:** 100% self-contained extension code.
-- **Zero Tracking:** No analytics, no telemetry, no tracking pixels.
-- **Manifest V3 Compliant:** Built to Google's modern security and performance standards.
+• Zero Chrome API permissions: Requests zero extra Chrome API permissions (manifest permissions list is empty).
+• Strict site scope: Runs locally only on https://www.linkedin.com/* pages.
+• Zero data collection: Never reads your drafts, logs keystrokes, sets cookies, or tracks browsing.
+• Lightweight Manifest V3: Under 30 KB with self-contained JavaScript and zero external libraries.
+```
