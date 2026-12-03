@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "LinkedIn Rich Text Shortcuts",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Enables native bold text formatting (Ctrl+B / Cmd+B) in LinkedIn post and comment editors.",
   "author": "LinkedIn Rich Text Shortcuts",
   "homepage_url": "https://bhanubais.github.io/bold-text-on-linkedin/",

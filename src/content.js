@@ -36,13 +36,31 @@
   ];
 
   function isBoldShortcut(event) {
-    if (!event) return false;
+    if (!event || event.isComposing || event.keyCode === 229) {
+      return false;
+    }
     const isModifier = Boolean(event.ctrlKey || event.metaKey);
     if (!isModifier || event.shiftKey || event.altKey) {
       return false;
     }
     const key = event.key ? event.key.toLowerCase() : "";
     return key === "b" || event.code === "KeyB";
+  }
+
+  function isValidEditable(element) {
+    if (!element || element.isContentEditable === false) {
+      return false;
+    }
+    if (element.classList && element.classList.contains("ql-clipboard")) {
+      return false;
+    }
+    if (
+      typeof element.getAttribute === "function" &&
+      element.getAttribute("aria-hidden") === "true"
+    ) {
+      return false;
+    }
+    return true;
   }
 
   function findLinkedInEditor(target) {
@@ -61,18 +79,36 @@
     // 1. Direct match against known LinkedIn editor hierarchy
     for (const selector of EDITOR_SELECTORS) {
       const matched = element.closest(selector);
-      if (matched && matched.isContentEditable !== false) {
+      if (isValidEditable(matched)) {
         return matched;
       }
     }
 
     // 2. Fallback: Any valid contenteditable container within LinkedIn
     const editable = element.closest('[contenteditable="true"]');
-    if (editable && editable.isContentEditable !== false) {
+    if (isValidEditable(editable)) {
       return editable;
     }
 
     return null;
+  }
+
+  function resolveEventTarget(event, documentRef) {
+    if (event && typeof event.composedPath === "function") {
+      const path = event.composedPath();
+      if (Array.isArray(path) && path.length > 0 && path[0]) {
+        return path[0];
+      }
+    }
+
+    let target =
+      (event && event.target) || (documentRef ? documentRef.activeElement : null);
+
+    while (target && target.shadowRoot && target.shadowRoot.activeElement) {
+      target = target.shadowRoot.activeElement;
+    }
+
+    return target;
   }
 
   function applyBoldFormatting(editor, doc) {
@@ -82,8 +118,18 @@
 
     let applied = false;
 
-    // Attempt modern InputEvent (DOM Level 3 / Input Events Level 2)
+    // Primary path: native contenteditable bold toggle (verified across Tiptap/ProseMirror & Quill)
+    if (documentRef && typeof documentRef.execCommand === "function") {
+      try {
+        applied = Boolean(documentRef.execCommand("bold", false, null));
+      } catch {
+        applied = false;
+      }
+    }
+
+    // Fallback: DOM Level 3 InputEvent if execCommand is unavailable or declined
     if (
+      !applied &&
       editor &&
       typeof InputEvent === "function" &&
       typeof editor.dispatchEvent === "function"
@@ -100,20 +146,6 @@
           applied = true;
         }
       } catch {
-        // Continue to fallback
-      }
-    }
-
-    // Robust fallback for contenteditable environments
-    if (
-      !applied &&
-      documentRef &&
-      typeof documentRef.execCommand === "function"
-    ) {
-      try {
-        documentRef.execCommand("bold", false, null);
-        applied = true;
-      } catch {
         // Silently handle edge cases without throwing
       }
     }
@@ -128,8 +160,7 @@
 
     const documentRef =
       doc || (typeof document !== "undefined" ? document : null);
-    const target =
-      event.target || (documentRef ? documentRef.activeElement : null);
+    const target = resolveEventTarget(event, documentRef);
     const editor = findLinkedInEditor(target);
 
     if (!editor) {
@@ -141,6 +172,10 @@
     }
     if (typeof event.stopPropagation === "function") {
       event.stopPropagation();
+    }
+
+    if (event.repeat) {
+      return;
     }
 
     applyBoldFormatting(editor, documentRef);
