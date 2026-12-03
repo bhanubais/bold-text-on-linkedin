@@ -54,21 +54,23 @@ Acknowledge initialization by stating the current macro-state and the immediate 
 | Track | Sub-Agent | Domain | State File | Status | Key Deliverables |
 |---|---|---|---|---|---|
 | **Track 1: Engineering** | `extension-architect` | `/src/` | `@.ai/agents/extension-architect.md` | 🟢 Completed | MV3 manifest, Mac `Cmd+B` support, resilient Tiptap DOM detection, zero permissions, 16/32/48/128px icons, `background.js` action handler, 7 Bun tests passing, packaged `dist/LinkedIn-Rich-Text-Shortcuts-v2.0.0.zip`. |
-| **Track 2: Store ASO & Trust** | `store-copywriter` | `/store-assets/` | `@.ai/agents/store-copywriter.md` | 🟢 Completed | `store-assets/description.md` (125/132 char short desc, keyword-rich copy), `store-assets/privacy-policy.md` (verified repo URLs, zero data collection), `store-assets/single-purpose.md` (CWS review & Safe Browsing justification), `store-assets/changelog.md`. |
+| **Track 2: Store ASO & Trust** | `store-copywriter` | `/store-assets/` | `@.ai/agents/store-copywriter.md` | 🟢 Completed | Initial `store-assets/description.md`, `privacy-policy.md`, `single-purpose.md`, `changelog.md`. |
 | **Track 3: Brand & Visuals (v1)** | `brand-designer` | `/design/` | `@.ai/agents/brand-designer.md` | 🟢 Completed | Authentic 3D masters from `/images/` promoted to `/design/store-screenshots/` and `/design/promo-tiles/`, complete asset catalog in `design/README.md`. |
 | **Track 4: Growth Marketing** | `growth-hacker` | `/marketing/` | `@.ai/agents/growth-hacker.md` | 🟢 Completed | 5 LinkedIn posts, Twitter 7-tweet launch thread, complete Product Hunt launch kit, and Day 1-14 master playbook in `marketing/README.md`. |
 | **Track 5: Repository Documentation** | `docs-copywriter` | Root `/` | `@.ai/agents/docs-copywriter.md` | 🟢 Completed | Official root `README.md`: High-visibility hero banner + badges + Unicode Trap comparison + shortcut table + Bun developer quickstart + architecture & privacy disclosures. |
 | **Track 6: Web Systems & GitHub Pages** | `web-architect` | `/docs/` | `@.ai/agents/web-architect.md` | 🟢 Completed | Polished static website in `/docs/` with uncluttered single-line header, 4-item core nav, high-res 1571x1001 hero graphic, and live interactive shortcut simulator. |
 | **Track 7: Hotfix & Browser QA** | `extension-debugger` | `/src/` & `/.ai/evals/` | `@.ai/agents/extension-debugger.md` | 🟢 Completed | Fixed v2.0.1 bold formatting & event/observer edge cases (`src/content.js`, `src/background.js`), added 6 TDD regression tests (13/13 passing in Bun), verified 0 extension console errors in live Chrome 158, and packaged `dist/LinkedIn-Rich-Text-Shortcuts-v2.0.1.zip`. |
 | **Track 8: CWS Banner Upgrade** | `brand-designer` | `/design/` | `@.ai/agents/brand-designer.md` | 🟢 Completed | Upgraded all 5 CWS 1280x800 screenshots + 3 promo tiles (440x280, 920x680, 1400x560) to studio-grade visuals outclassing `@competitors/banners/`, updated `design/README.md`, merged to `main`. |
+| **Track 9: CWS Description Rewrite** | `store-copywriter` | `/store-assets/` | `@.ai/agents/store-copywriter.md` | 🟢 Completed | Rewrote `store-assets/description.md` into tight, plain-text Chrome Web Store copy (121-char Short Description, 1,720-char Detailed Description, 212-char hook, zero Markdown, zero em/en-dashes), merged to `main`. |
 
 ---
 
 ## 4. Current Working State & Active Branch
 
 - **Active Branch:** `main`
-- **Status:** Tracks 7 (`v2.0.1` hotfix) and 8 (studio CWS banners) merged into `main`.
+- **Status:** Tracks 1 through 9 all merged cleanly into `main`, `bun test` passing (13/13), `v2.0.1` package and CWS store assets synced.
 - **Immediate Founder Actions:**
-  1. Upload `dist/LinkedIn-Rich-Text-Shortcuts-v2.0.1.zip` and the 5 upgraded CWS screenshots (`design/store-screenshots/`) to the Chrome Web Store Developer Dashboard.
+  1. Upload `dist/LinkedIn-Rich-Text-Shortcuts-v2.0.1.zip`, the 5 upgraded screenshots (`design/store-screenshots/`), and the plain-text copy (`store-assets/description.md`) to the Chrome Web Store Developer Dashboard.
+
 
 
